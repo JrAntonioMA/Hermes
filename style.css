@@ -1,0 +1,127 @@
+body {
+    transition: background-color 0.6s ease, background-image 0.6s ease;
+    min-height: 100vh;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 2.5rem;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.12);
+    padding: 2.5rem 2rem;
+    transition: box-shadow 0.4s ease;
+}
+
+.btn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    min-width: 130px;
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    letter-spacing: 0.025em;
+    font-size: 1.1rem;
+}
+
+.btn:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.btn-yes {
+    background-color: #1e293b;
+    color: #f8fafc;
+    border-color: #334155;
+}
+
+.btn-yes:hover {
+    background-color: #0f172a;
+    border-color: #475569;
+    transform: scale(1.02);
+    box-shadow: 0 8px 28px rgba(30, 41, 59, 0.3);
+}
+
+.btn-no {
+    background-color: #475569;
+    color: #f1f5f9;
+    border-color: #64748b;
+}
+
+.btn-no:hover {
+    background-color: #334155;
+    border-color: #94a3b8;
+    transform: scale(1.02);
+    box-shadow: 0 8px 28px rgba(71, 85, 105, 0.3);
+}
+
+body {
+    background: linear-gradient(145deg, #f1f5f9 0%, #e2e8f0 100%);
+}
+
+body.state-yes {
+    background: radial-gradient(ellipse at 30% 40%, #fde047, #b45309 80%);
+}
+
+body.state-no-1 {
+    background: linear-gradient(145deg, #e2e8f0, #cbd5e1);
+}
+
+body.state-no-2 {
+    background: linear-gradient(145deg, #cbd5e1, #94a3b8);
+}
+
+body.state-no-3 {
+    background: linear-gradient(145deg, #94a3b8, #64748b);
+}
+
+body.state-no-4 {
+    background: linear-gradient(145deg, #64748b, #475569);
+}
+
+body.state-no-5 {
+    background: linear-gradient(145deg, #475569, #1e293b);
+}
+
+body.state-no-final {
+    background: radial-gradient(ellipse at 50% 60%, #1e293b, #0f172a 90%);
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+}
+
+body.state-no-4 .card,
+body.state-no-5 .card,
+body.state-no-final .card {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+body.state-yes .card {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.image-container img {
+    max-height: 240px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.5s ease;
+}
+
+@media (min-width: 640px) {
+    .image-container img {
+        max-height: 300px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .image-container img {
+        max-height: 340px;
+    }
+}
+
+.hidden-no {
+    display: none !important;
+}
